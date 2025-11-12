@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.onnx
+*.bin
+*.log
+*.pt
+.env
+.venv/
+myenv/
+out/
+
+models/*.onnx
+models/distilbert-base-uncased.onnx.data
+*.pt
+*.bin
